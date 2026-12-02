@@ -3,7 +3,7 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-01T03:13:42.910Z",
+  "generatedAt": "2026-12-02T11:20:01.620Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
@@ -11,18 +11,26 @@
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 15
+      "searches": 16
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 13
+      "searches": 15
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour/",
-      "searches": 11
+      "searches": 13
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
+      "searches": 12
+    },
+    {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
+      "searches": 10
+    },
+    {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
       "searches": 10
     },
     {
@@ -30,15 +38,11 @@
       "searches": 10
     },
     {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 9
+    },
+    {
       "url": "https://vaad.ar/producto/galletas-de-arroz-marca-rodez/",
-      "searches": 9
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 9
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
       "searches": 9
     },
     {
@@ -47,10 +51,6 @@
     },
     {
       "url": "https://vaad.ar/producto/alaga-de-sushi/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
       "searches": 8
     },
     {
@@ -66,10 +66,6 @@
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/polenta-marca-arcor/",
-      "searches": 8
-    },
-    {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
       "searches": 7
     },
@@ -78,11 +74,15 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/dulce-de-batata-con-chocolate-marca-arcor/",
+      "url": "https://vaad.ar/producto/mermelada-blend-de-frutas-durazno-mango-marca-arcor/",
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/mermelada-blend-de-frutas-durazno-mango-marca-arcor/",
+      "url": "https://vaad.ar/producto/polenta-marca-arcor/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/pulpa-de-acai-marca-del-parque/",
       "searches": 7
     }
   ]
