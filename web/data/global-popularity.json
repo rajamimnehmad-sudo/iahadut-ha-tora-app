@@ -3,7 +3,7 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-04T13:30:40.982Z",
+  "generatedAt": "2026-12-05T08:29:32.713Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
@@ -30,12 +30,16 @@
       "searches": 14
     },
     {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 13
+    },
+    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
       "searches": 12
     },
     {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
-      "searches": 11
+      "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
+      "searches": 10
     },
     {
       "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
@@ -43,14 +47,10 @@
     },
     {
       "url": "https://vaad.ar/producto/alaga-de-sushi/",
-      "searches": 9
-    },
-    {
-      "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
+      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
       "searches": 8
     },
     {
@@ -62,10 +62,6 @@
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
-      "searches": 7
-    },
-    {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
       "searches": 7
     },
@@ -74,15 +70,19 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/atun-marca-mar-caribe/",
-      "searches": 6
+      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
+      "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
+      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
       "searches": 6
     },
     {
       "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-coco-y-almendras/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-original/",
       "searches": 6
     }
   ]
