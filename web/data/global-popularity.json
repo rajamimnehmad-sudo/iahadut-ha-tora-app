@@ -3,19 +3,19 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-05T20:56:32.682Z",
+  "generatedAt": "2026-12-06T08:14:19.178Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 22
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
       "searches": 18
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 17
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "searches": 18
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
