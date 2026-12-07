@@ -3,11 +3,11 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-06T20:57:47.677Z",
+  "generatedAt": "2026-12-07T08:59:57.105Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 22
+      "searches": 21
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
@@ -15,7 +15,7 @@
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 18
+      "searches": 16
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
@@ -34,19 +34,27 @@
       "searches": 13
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 12
+      "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
+      "searches": 11
     },
     {
-      "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
-      "searches": 10
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
+      "searches": 11
     },
     {
       "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
       "searches": 10
     },
     {
+      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
+      "searches": 9
+    },
+    {
       "url": "https://vaad.ar/producto/alaga-de-sushi/",
+      "searches": 8
+    },
+    {
+      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
       "searches": 8
     },
     {
@@ -62,19 +70,11 @@
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 7
-    },
-    {
       "url": "https://vaad.ar/producto/bebida-de-avena-marca-amande/",
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
-      "searches": 7
-    },
-    {
-      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
+      "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
       "searches": 6
     },
     {
