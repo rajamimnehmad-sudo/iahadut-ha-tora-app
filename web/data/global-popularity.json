@@ -3,7 +3,7 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-08T02:37:08.091Z",
+  "generatedAt": "2026-12-08T23:49:12.575Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
@@ -11,7 +11,7 @@
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 18
+      "searches": 19
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
@@ -50,15 +50,7 @@
       "searches": 9
     },
     {
-      "url": "https://vaad.ar/producto/alaga-de-sushi/",
-      "searches": 8
-    },
-    {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
       "searches": 8
     },
     {
@@ -70,19 +62,27 @@
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/bebida-de-avena-marca-amande/",
+      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
       "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/barrita-proteica-marca-wik/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
+      "searches": 6
     },
     {
       "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-coco-y-almendras/",
+      "url": "https://vaad.ar/producto/leche-entera-marca-la-suipachense/",
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-original/",
+      "url": "https://vaad.ar/producto/mermelada-de-durazno-marca-arcor/",
       "searches": 6
     }
   ]
