@@ -3,7 +3,7 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-08T23:49:12.575Z",
+  "generatedAt": "2026-12-09T12:01:06.915Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
@@ -23,7 +23,7 @@
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
-      "searches": 14
+      "searches": 15
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour/",
@@ -35,7 +35,7 @@
     },
     {
       "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
-      "searches": 11
+      "searches": 12
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
@@ -66,23 +66,23 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/barrita-proteica-marca-wik/",
-      "searches": 6
+      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/panko-rebozador-japones/",
+      "searches": 7
     },
     {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
       "searches": 6
     },
     {
+      "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
+      "searches": 6
+    },
+    {
       "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/leche-entera-marca-la-suipachense/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/mermelada-de-durazno-marca-arcor/",
       "searches": 6
     }
   ]
