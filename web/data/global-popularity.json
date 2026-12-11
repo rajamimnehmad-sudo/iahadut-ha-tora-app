@@ -3,74 +3,70 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-10T03:42:28.316Z",
+  "generatedAt": "2026-12-11T06:12:11.731Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 20
+      "searches": 18
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 18
+      "searches": 17
+    },
+    {
+      "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
+      "searches": 16
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
       "searches": 15
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 15
-    },
-    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
-      "searches": 15
+      "searches": 14
     },
     {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
       "searches": 13
     },
     {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "searches": 13
+    },
+    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour/",
-      "searches": 12
+      "searches": 11
     },
     {
       "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
-      "searches": 11
+      "searches": 10
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
       "searches": 10
     },
     {
-      "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
-      "searches": 10
-    },
-    {
-      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
-      "searches": 9
-    },
-    {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/pita-chips-marca-almadre-3/",
+      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
       "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/pita-chips-marca-almadre/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 7
-    },
-    {
-      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
-      "searches": 7
     },
     {
       "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
+      "searches": 8
+    },
+    {
+      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
+      "searches": 8
+    },
+    {
+      "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
+      "searches": 8
+    },
+    {
+      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
       "searches": 7
     },
     {
@@ -83,6 +79,10 @@
     },
     {
       "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/leche-entera-marca-la-suipachense/",
       "searches": 6
     }
   ]
