@@ -3,8 +3,12 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-11T06:12:11.731Z",
+  "generatedAt": "2026-12-12T06:11:35.021Z",
   "products": [
+    {
+      "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
+      "searches": 20
+    },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 18
@@ -12,10 +16,6 @@
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
       "searches": 17
-    },
-    {
-      "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 16
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
@@ -38,6 +38,10 @@
       "searches": 11
     },
     {
+      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
+      "searches": 10
+    },
+    {
       "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
       "searches": 10
     },
@@ -47,10 +51,6 @@
     },
     {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
       "searches": 8
     },
     {
@@ -74,15 +74,15 @@
       "searches": 7
     },
     {
+      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
+      "searches": 6
+    },
+    {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
       "searches": 6
     },
     {
       "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/leche-entera-marca-la-suipachense/",
       "searches": 6
     }
   ]
