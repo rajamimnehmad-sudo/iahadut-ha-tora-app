@@ -3,11 +3,11 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-12T06:11:35.021Z",
+  "generatedAt": "2026-12-13T04:56:22.771Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 20
+      "searches": 21
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
