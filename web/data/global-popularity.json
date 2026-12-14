@@ -3,15 +3,15 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-13T04:56:22.771Z",
+  "generatedAt": "2026-12-14T04:00:15.383Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 21
+      "searches": 24
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 18
+      "searches": 19
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
@@ -26,35 +26,35 @@
       "searches": 14
     },
     {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
       "searches": 13
+    },
+    {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 12
+    },
+    {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
+      "searches": 12
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 13
+      "searches": 12
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour/",
-      "searches": 11
-    },
-    {
-      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 10
+      "searches": 12
     },
     {
       "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
       "searches": 10
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 10
+      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
+      "searches": 9
     },
     {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
       "searches": 8
     },
     {
@@ -78,11 +78,11 @@
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
+      "url": "https://vaad.ar/producto/barrita-marca-vitalgy-2/",
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
       "searches": 6
     }
   ]
