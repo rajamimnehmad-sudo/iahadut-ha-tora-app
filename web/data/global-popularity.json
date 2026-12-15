@@ -3,35 +3,35 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-14T04:00:15.383Z",
+  "generatedAt": "2026-12-15T10:21:17.571Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 24
+      "searches": 28
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 19
+      "searches": 20
+    },
+    {
+      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
+      "searches": 18
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 17
+      "searches": 15
+    },
+    {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 14
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
-      "searches": 15
+      "searches": 14
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
       "searches": 14
-    },
-    {
-      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 13
-    },
-    {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
-      "searches": 12
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
@@ -50,24 +50,20 @@
       "searches": 10
     },
     {
-      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
-      "searches": 9
-    },
-    {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/pastillas-marca-dorins/",
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
+      "searches": 8
+    },
+    {
+      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
       "searches": 8
     },
     {
       "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
       "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
-      "searches": 7
     },
     {
       "url": "https://vaad.ar/producto/panko-rebozador-japones/",
@@ -82,7 +78,11 @@
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
+      "url": "https://vaad.ar/producto/choclo-marca-arcor/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/dulce-de-batata-con-chocolate-marca-arcor/",
       "searches": 6
     }
   ]
