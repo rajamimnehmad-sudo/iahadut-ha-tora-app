@@ -3,26 +3,26 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-15T10:21:17.571Z",
+  "generatedAt": "2026-12-16T06:08:51.608Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 28
+      "searches": 32
+    },
+    {
+      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
+      "searches": 24
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 20
     },
     {
-      "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 18
-    },
-    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 15
+      "searches": 16
     },
     {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
       "searches": 14
     },
     {
@@ -34,8 +34,8 @@
       "searches": 14
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 12
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 13
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
@@ -50,10 +50,6 @@
       "searches": 10
     },
     {
-      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 8
-    },
-    {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
       "searches": 8
     },
@@ -62,11 +58,11 @@
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
-      "searches": 8
+      "url": "https://vaad.ar/producto/panko-rebozador-japones/",
+      "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/panko-rebozador-japones/",
+      "url": "https://vaad.ar/producto/pita-chips-marca-almadre-2/",
       "searches": 7
     },
     {
@@ -75,6 +71,10 @@
     },
     {
       "url": "https://vaad.ar/producto/barrita-marca-vitalgy-2/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
       "searches": 6
     },
     {
