@@ -3,23 +3,23 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-18T17:54:48.624Z",
+  "generatedAt": "2026-12-19T05:45:51.005Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 39
+      "searches": 42
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 28
+      "searches": 30
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 19
+      "searches": 20
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 16
+      "searches": 17
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
@@ -46,8 +46,12 @@
       "searches": 12
     },
     {
+      "url": "https://vaad.ar/producto/atun-marca-mar-caribe/",
+      "searches": 9
+    },
+    {
       "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
-      "searches": 10
+      "searches": 9
     },
     {
       "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
@@ -62,15 +66,7 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
-      "searches": 7
-    },
-    {
       "url": "https://vaad.ar/producto/pasta-untable-de-avellanas-marca-ancestral/",
-      "searches": 7
-    },
-    {
-      "url": "https://vaad.ar/producto/polenta-marca-arcor/",
       "searches": 7
     },
     {
@@ -78,11 +74,15 @@
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/atun-marca-mar-caribe/",
+      "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
+      "url": "https://vaad.ar/producto/mani-con-cascara-marca-titan/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/mermelada-de-damasco-bc-marca-la-campagnola/",
       "searches": 6
     }
   ]
