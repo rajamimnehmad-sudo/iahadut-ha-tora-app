@@ -3,23 +3,23 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-19T17:18:43.196Z",
+  "generatedAt": "2026-12-20T05:41:10.731Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 42
+      "searches": 44
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 30
+      "searches": 31
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 20
+      "searches": 19
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 17
+      "searches": 18
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
@@ -54,10 +54,6 @@
       "searches": 9
     },
     {
-      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 8
-    },
-    {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
       "searches": 8
     },
@@ -66,12 +62,16 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/pasta-untable-de-avellanas-marca-ancestral/",
+      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
-      "searches": 6
+      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/pasta-untable-de-avellanas-marca-ancestral/",
+      "searches": 7
     },
     {
       "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
