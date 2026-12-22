@@ -3,46 +3,46 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-21T21:19:13.775Z",
+  "generatedAt": "2026-12-22T07:05:23.379Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 48
+      "searches": 50
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 35
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 19
+      "searches": 36
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 19
     },
     {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
+      "searches": 18
+    },
+    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 17
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
-      "searches": 17
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
       "searches": 16
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 14
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
+      "searches": 16
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour/",
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
       "searches": 14
     },
     {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 13
+    },
+    {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "searches": 13
+    },
+    {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour/",
       "searches": 13
     },
     {
@@ -66,15 +66,11 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/barritas-de-fruta-marca-less/",
-      "searches": 7
-    },
-    {
       "url": "https://vaad.ar/producto/pasta-untable-de-avellanas-marca-ancestral/",
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/mani-con-cascara-marca-titan/",
+      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-coco-y-almendras/",
       "searches": 6
     },
     {
@@ -82,7 +78,11 @@
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/obleas-marca-santa-maria/",
+      "url": "https://vaad.ar/producto/pure-de-tomate-marca-la-campagnola-2/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/salmon-ahumado-marca-superbe/",
       "searches": 6
     }
   ]
