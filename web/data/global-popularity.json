@@ -3,22 +3,22 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-22T19:40:04.011Z",
+  "generatedAt": "2026-12-23T06:35:14.133Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 50
+      "searches": 52
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 36
-    },
-    {
-      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 19
+      "searches": 37
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
+      "searches": 18
+    },
+    {
+      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 18
     },
     {
@@ -70,7 +70,11 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-coco-y-almendras/",
+      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/fideos-marca-lucchetti/",
       "searches": 6
     },
     {
@@ -78,11 +82,7 @@
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/pure-de-tomate-marca-la-campagnola-2/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/salmon-ahumado-marca-superbe/",
+      "url": "https://vaad.ar/producto/polenta-marca-arcor/",
       "searches": 6
     }
   ]
