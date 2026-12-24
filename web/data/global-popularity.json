@@ -3,42 +3,38 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-23T19:20:25.106Z",
+  "generatedAt": "2026-12-24T06:46:53.086Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 52
+      "searches": 56
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 37
+      "searches": 40
+    },
+    {
+      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
+      "searches": 19
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
       "searches": 18
     },
     {
-      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 18
-    },
-    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 16
+      "searches": 15
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
-      "searches": 16
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
-      "searches": 14
+      "searches": 15
     },
     {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
-      "searches": 13
+      "searches": 14
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
       "searches": 13
     },
     {
@@ -46,16 +42,20 @@
       "searches": 13
     },
     {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "searches": 12
+    },
+    {
       "url": "https://vaad.ar/producto/atun-marca-mar-caribe/",
+      "searches": 9
+    },
+    {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
       "searches": 9
     },
     {
       "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
       "searches": 9
-    },
-    {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
-      "searches": 8
     },
     {
       "url": "https://vaad.ar/producto/aceite-de-oliva-marca-la-pocitana/",
@@ -74,15 +74,15 @@
       "searches": 6
     },
     {
+      "url": "https://vaad.ar/producto/extracto-de-tomate-marca-la-campagnola/",
+      "searches": 6
+    },
+    {
       "url": "https://vaad.ar/producto/fideos-marca-lucchetti/",
       "searches": 6
     },
     {
       "url": "https://vaad.ar/producto/mermelada-de-damasco-bc-marca-la-campagnola/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/polenta-marca-arcor/",
       "searches": 6
     }
   ]
