@@ -3,22 +3,22 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-25T19:03:04.027Z",
+  "generatedAt": "2026-12-26T06:43:21.686Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 59
+      "searches": 63
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 41
-    },
-    {
-      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 18
+      "searches": 43
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
+      "searches": 17
+    },
+    {
+      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 17
     },
     {
@@ -34,16 +34,16 @@
       "searches": 13
     },
     {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
+      "searches": 11
+    },
+    {
       "url": "https://vaad.ar/producto/papas-marca-carrefour/",
-      "searches": 12
+      "searches": 11
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
-      "searches": 11
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 11
+      "searches": 10
     },
     {
       "url": "https://vaad.ar/producto/atun-marca-mar-caribe/",
@@ -58,11 +58,11 @@
       "searches": 9
     },
     {
-      "url": "https://vaad.ar/producto/aceite-de-oliva-marca-la-pocitana/",
-      "searches": 7
+      "url": "https://vaad.ar/producto/cerveza-marca-buller-10/",
+      "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
+      "url": "https://vaad.ar/producto/aceite-de-oliva-marca-la-pocitana/",
       "searches": 7
     },
     {
@@ -74,11 +74,11 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
+      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
       "searches": 6
     },
     {
-      "url": "https://vaad.ar/producto/cerveza-marca-buller-10/",
+      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
       "searches": 6
     },
     {
