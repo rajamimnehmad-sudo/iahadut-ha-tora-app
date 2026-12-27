@@ -3,7 +3,7 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-26T17:52:42.849Z",
+  "generatedAt": "2026-12-27T06:37:47.418Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
@@ -14,12 +14,12 @@
       "searches": 43
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
+      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 17
     },
     {
-      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 17
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
+      "searches": 16
     },
     {
       "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
@@ -31,18 +31,14 @@
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
-      "searches": 13
+      "searches": 12
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 11
+      "searches": 10
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour/",
-      "searches": 11
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
       "searches": 10
     },
     {
@@ -58,11 +54,23 @@
       "searches": 9
     },
     {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
+      "searches": 9
+    },
+    {
       "url": "https://vaad.ar/producto/cerveza-marca-buller-10/",
       "searches": 8
     },
     {
       "url": "https://vaad.ar/producto/aceite-de-oliva-marca-la-pocitana/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/golosina-marca-ring-pop-2/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/golosina-marca-ring-pop-3/",
       "searches": 7
     },
     {
@@ -75,14 +83,6 @@
     },
     {
       "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/atun-marca-mare-pronto/",
-      "searches": 6
-    },
-    {
-      "url": "https://vaad.ar/producto/extracto-de-tomate-marca-la-campagnola/",
       "searches": 6
     }
   ]
