@@ -3,26 +3,26 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-30T19:56:14.292Z",
+  "generatedAt": "2026-12-31T07:26:00.532Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 71
+      "searches": 74
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 48
+      "searches": 49
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
       "searches": 15
     },
     {
-      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 13
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
+      "searches": 12
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
+      "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
       "searches": 12
     },
     {
@@ -34,15 +34,15 @@
       "searches": 9
     },
     {
-      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
-      "searches": 9
-    },
-    {
       "url": "https://vaad.ar/producto/cerveza-marca-buller-10/",
       "searches": 8
     },
     {
-      "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
+      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-coco-y-almendras/",
+      "searches": 8
+    },
+    {
+      "url": "https://vaad.ar/producto/mermelada-de-damasco-bc-marca-la-campagnola/",
       "searches": 8
     },
     {
@@ -58,15 +58,15 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff-2/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/dulce-de-batata-marca-arcor/",
       "searches": 7
     },
     {
       "url": "https://vaad.ar/producto/golosina-marca-ring-pop-3/",
-      "searches": 7
-    },
-    {
-      "url": "https://vaad.ar/producto/leche-de-almendras-marca-amande-sabor-coco-y-almendras/",
       "searches": 7
     },
     {
