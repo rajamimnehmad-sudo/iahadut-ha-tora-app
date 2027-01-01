@@ -3,31 +3,27 @@
   "source": "google-analytics",
   "metric": "catalog_product_search",
   "windowDays": 28,
-  "generatedAt": "2026-12-31T20:15:49.792Z",
+  "generatedAt": "2027-01-01T07:41:14.385Z",
   "products": [
     {
       "url": "https://vaad.ar/producto/caramelos-rellenos-frutales-marca-arcor/",
-      "searches": 74
+      "searches": 75
     },
     {
       "url": "https://vaad.ar/producto/caramelos-baston-viena-marca-arcor/",
-      "searches": 49
+      "searches": 52
     },
     {
       "url": "https://vaad.ar/producto/papas-marca-carrefour-2/",
-      "searches": 15
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
-      "searches": 12
+      "searches": 16
     },
     {
       "url": "https://vaad.ar/producto/pure-de-tomate-marca-arcor/",
-      "searches": 12
+      "searches": 13
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
-      "searches": 11
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-3/",
+      "searches": 10
     },
     {
       "url": "https://vaad.ar/producto/atun-marca-mar-caribe/",
@@ -43,14 +39,6 @@
     },
     {
       "url": "https://vaad.ar/producto/mermelada-de-damasco-bc-marca-la-campagnola/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-5/",
-      "searches": 8
-    },
-    {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour/",
       "searches": 8
     },
     {
@@ -74,7 +62,11 @@
       "searches": 7
     },
     {
-      "url": "https://vaad.ar/producto/papas-marca-carrefour-4/",
+      "url": "https://vaad.ar/producto/papas-marca-carrefour-6/",
+      "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/papas-marca-carrefour/",
       "searches": 7
     },
     {
@@ -84,6 +76,14 @@
     {
       "url": "https://vaad.ar/producto/polenta-marca-arcor/",
       "searches": 7
+    },
+    {
+      "url": "https://vaad.ar/producto/alcaucil-marca-greens/",
+      "searches": 6
+    },
+    {
+      "url": "https://vaad.ar/producto/bebida-alcoholica-marca-smirnoff/",
+      "searches": 6
     }
   ]
 }
